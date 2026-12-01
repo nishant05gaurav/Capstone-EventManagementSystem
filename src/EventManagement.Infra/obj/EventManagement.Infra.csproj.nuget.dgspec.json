@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Infra/EventManagement.Infra.csproj": {}
+  },
+  "projects": {
+    "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/EventManagement.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/EventManagement.Core.csproj",
+        "projectName": "EventManagement.Core",
+        "projectPath": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/EventManagement.Core.csproj",
+        "packagesPath": "/Users/imnishant/.nuget/packages/",
+        "outputPath": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/imnishant/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Infra/EventManagement.Infra.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Infra/EventManagement.Infra.csproj",
+        "projectName": "EventManagement.Infra",
+        "projectPath": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Infra/EventManagement.Infra.csproj",
+        "packagesPath": "/Users/imnishant/.nuget/packages/",
+        "outputPath": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Infra/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/imnishant/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/EventManagement.Core.csproj": {
+                "projectPath": "/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/EventManagement.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

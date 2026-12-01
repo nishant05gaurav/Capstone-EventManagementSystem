@@ -1,0 +1,12 @@
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/bin/Debug/net8.0/EventManagement.Core.deps.json
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/bin/Debug/net8.0/EventManagement.Core.dll
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/bin/Debug/net8.0/EventManagement.Core.pdb
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.AssemblyInfoInputs.cache
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.AssemblyInfo.cs
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.csproj.CoreCompileInputs.cache
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.sourcelink.json
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.dll
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/refint/EventManagement.Core.dll
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/EventManagement.Core.pdb
+/Users/imnishant/Development/wipro COE/Capstone Project/EventManagementSystem/src/EventManagement.Core/obj/Debug/net8.0/ref/EventManagement.Core.dll
